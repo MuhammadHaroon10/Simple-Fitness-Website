@@ -11,7 +11,7 @@ const changeTextBtn = document.getElementById("changeTextBtn");
 const heroText = document.getElementById("heroText");
 
 changeTextBtn.addEventListener("click", function () {
-  heroText.innerText = "Nice! JavaScript changed this text on button click.";
+  heroText.innerText = "Thanks for your interest! More fitness tips coming soon.";
 });
 
 // Contact form (frontend)
